@@ -1236,7 +1236,7 @@ footer.foot strong { color: var(--ink); }
   }
   function chatText() {
     return state.plan.map(e => {
-      const L = [`🎵 ${e.p.name || "Performance"}`, `${fmtWhen(e.p)}${e.p.venue ? " · " + e.p.venue : ""}`];
+      const L = [`♪ ${e.p.name || "Performance"}`, `${fmtWhen(e.p)}${e.p.venue ? " · " + e.p.venue : ""}`];
       if (state.seat.conductor && state.seat.condName) L.push(`Conductor: ${state.seat.condName}`);
       SECS.forEach(s => { if (e.lineup[s].length) L.push(`${SEC_NAME[s]}: ${e.lineup[s].map(x => x.m.name).join(", ")}`); });
       if (e.band.length) L.push(`Musicians: ${e.band.map(x => `${x.m.name} (${x.m.inst})`).join(", ")}`);
