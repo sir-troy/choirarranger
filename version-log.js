@@ -4,6 +4,14 @@ window.USEFUL_VERSION_LOG = {
   "app": "Choir Arranger",
   "entries": [
     {
+      "version": "1.2",
+      "date": "2026-12-29",
+      "notes": [
+        "PDF and seat plan image: Powered by line and a faint logo behind the page",
+        "PDF files are much smaller"
+      ]
+    },
+    {
       "version": "1.1",
       "date": "2026-12-04",
       "notes": [
